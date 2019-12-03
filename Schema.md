@@ -38,8 +38,8 @@
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
-| user_id | integer | not null, indexed |
-| business_ id | integer | not null, indexed |
+| user_id | integer | not null, indexed, foreign key |
+| business_ id | integer | not null, indexed, foreign key  |
 | title | string | optional |
 | body | text | optional |
 | rating | integer | optional |
@@ -83,7 +83,7 @@
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
-| user_id | integer | not null |
-| business_ id | integer | not null |
+| user_id | integer | not null, foreign key  |
+| business_ id | integer | not null, foreign key  |
 | body | text | not null |
 
