@@ -29,6 +29,7 @@
 | menu | object / hash | has many menu_items |
 | services | array | array of strings |
 | website | string | optional |
+| image_url | file_path | optional |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 * index on name, unique: true
@@ -48,7 +49,7 @@
 | title | string | optional |
 | body | text | optional |
 | rating | integer | optional |
-| image_url | jpg | optional |
+| image_url | file_path | optional |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 * index on user_id
