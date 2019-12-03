@@ -48,7 +48,7 @@
 | title | string | optional |
 | body | text | optional |
 | rating | integer | optional |
-| image | jpg | optional |
+| image_url | jpg | optional |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 * index on user_id
