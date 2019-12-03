@@ -55,6 +55,12 @@
 * filter by attribute keys, price
 * filter by functions: highest rated, most reviewed
 
+# Map
+### No database storage
+### Will have to learn how to do this. Most likely it utilizes some APIs
+* Search for nearby businesses based off filters and users locations
+* Clickable icons to display more info about a business
+
 # Attributes
 | column name | data type | details |
 |---|---|---|
