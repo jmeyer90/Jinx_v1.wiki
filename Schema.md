@@ -57,8 +57,8 @@
 
 # Map
 ### No database storage
-### Will have to learn how to do this. Most likely it utilizes some APIs
-* Search for nearby businesses based off filters and users locations
+### Will import relevant library / node / gem-file.
+* Search for nearby businesses based off filters and user's locations
 * Clickable icons to display more info about a business
 
 # Attributes
