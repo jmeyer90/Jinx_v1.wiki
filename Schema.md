@@ -6,6 +6,9 @@
 | email | string | not null, indexed, unique |
 | session_token | string | not null, indexed, unique |
 | password_digest | string | not null |
+| fName | string | not null |
+| lName | string | not null |
+| location | object / hash | optional |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 * index on username, unique: true
@@ -26,6 +29,8 @@
 | menu | object / hash | has many menu_items |
 | services | array | array of strings |
 | website | string | optional |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 * index on name, unique: true
 * index on address, unique: true
 * index on type
@@ -44,6 +49,8 @@
 | body | text | optional |
 | rating | integer | optional |
 | image | jpg | optional |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 * index on user_id
 * index on business_id
 * has_many comments
@@ -69,6 +76,8 @@
 | hours of operation | array | null false, indexed, array of datetimes |
 | neighborhood | string | null false, indexed |
 | misc_attributes | array | indexed, array of strings |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 
 
 # MenuItem
@@ -78,6 +87,8 @@
 | title | string | null false |
 | price | integer | null false |
 | description | text | optional |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 
 # Comments
 | column name | data type | details |
@@ -86,4 +97,6 @@
 | user_id | integer | not null, foreign key  |
 | business_ id | integer | not null, foreign key  |
 | body | text | not null |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 
