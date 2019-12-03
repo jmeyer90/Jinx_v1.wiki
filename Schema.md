@@ -6,8 +6,8 @@
 | email | string | not null, indexed, unique |
 | session_token | string | not null, indexed, unique |
 | password_digest | string | not null |
-| fName | string | not null |
-| lName | string | not null |
+| f_name | string | not null |
+| l_name | string | not null |
 | location | object / hash | optional |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
