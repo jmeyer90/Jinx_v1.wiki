@@ -1,0 +1,83 @@
+# Users
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, primary key |
+| username | string | not null, indexed, unique |
+| email | string | not null, indexed, unique |
+| session_token | string | not null, indexed, unique |
+| password_digest | string | not null |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
+* has_many authored_reviews / authored_ratings
+
+
+# Businesses
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, primary key |
+| name | string | not null, indexed, unique |
+| address | string | not null, indexed, unique |
+| type | string | not null, indexed |
+| rating | integer | not null, indexed |
+| phone_number | string | not null |
+| menu | object / hash | has many menu_items |
+| services | array | array of strings |
+| website | string | optional |
+* index on name, unique: true
+* index on address, unique: true
+* index on type
+* index on rating
+* has_one owner ( instance of user )
+* has_one attribute_list ( hash, instance of attribute )
+* has_many reviews / ratings
+
+# Reviews / Ratings
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, primary key |
+| user_id | integer | not null, indexed |
+| business_ id | integer | not null, indexed |
+| title | string | optional |
+| body | text | optional |
+| rating | integer | optional |
+| image | jpg | optional |
+* index on user_id
+* index on business_id
+* has_many comments
+* function to make sure at least one of the four is present: title, body, rating, image
+
+# Search / Filters
+### No database storage
+* searches through all businesses by attribute keys and values.
+* filter by attribute keys, price
+* filter by functions: highest rated, most reviewed
+
+# Attributes
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, primary key |
+| cuisine | array | null false, indexed, array of strings |
+| hours of operation | array | null false, indexed, array of datetimes |
+| neighborhood | string | null false, indexed |
+| misc_attributes | array | indexed, array of strings |
+
+
+# MenuItem
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, primary key |
+| title | string | null false |
+| price | integer | null false |
+| description | text | optional |
+
+# Comments
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, primary key |
+| user_id | integer | not null |
+| business_ id | integer | not null |
+| body | text | not null |
+
