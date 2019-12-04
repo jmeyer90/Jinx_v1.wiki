@@ -31,7 +31,7 @@ Users can search for businesses by using the following filters:
 * Misc attributes: Good for groups, has happy hour, takes reservations, etc.
 
 ### Reviews / Ratings (12/17/19, 1 days)
-* Users can leave reviews for a business.
+* Users can leave reviews for a business. Reviews will show timestamps.
 * Users can leave ratings for a business.
 * Users can leave a review and rating for a business in a single post.
 * A business' rating is the median of all user ratings.
