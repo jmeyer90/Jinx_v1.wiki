@@ -8,5 +8,22 @@
 
 ## **_API Endpoints_**
 
+### users 
 
 
+### businesses
+
+
+### ratings/reviews
+
+
+### comments
+
+
+### menu
+
+
+### attribute lists
+
+
+### menus
