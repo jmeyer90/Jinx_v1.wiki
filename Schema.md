@@ -27,7 +27,6 @@
 | rating | integer | not null, indexed |
 | neighborhood | string | not null |
 | phone_number | string | not null, indexed |
-| menu | object / hash | has many menu_items |
 | cuisine | object / hash | contains strings |
 | services | object / hash | contains strings |
 | website | string | optional |
@@ -39,7 +38,8 @@
 * index on type
 * index on rating
 * has_one owner ( instance of user )
-* has_many attributes
+* has one menu
+* has_one attribute_list
 * has_many reviews / ratings
 
 # Reviews / Ratings
@@ -82,6 +82,15 @@
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
+# Menu
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, primary key |
+| business_id | string | null false, foreign key |
+| menu_items | object / hash | null false, contains foreign keys |
+| description | text | optional |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 
 # MenuItem
 | column name | data type | details |
@@ -99,7 +108,7 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key  |
 | business_ id | integer | not null, foreign key  |
-| parent_ id | integer | not null, foreign key  |
+| parent_ id | integer | optional, foreign key  |
 | body | text | not null |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
