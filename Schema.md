@@ -25,9 +25,11 @@
 | address | string | not null, indexed, unique |
 | type | string | not null, indexed |
 | rating | integer | not null, indexed |
-| phone_number | string | not null |
+| neighborhood | string | not null |
+| phone_number | string | not null, indexed |
 | menu | object / hash | has many menu_items |
-| services | array | array of strings |
+| cuisine | object / hash | contains strings |
+| services | object / hash | contains strings |
 | website | string | optional |
 | image_url | file_path | optional |
 |created_at | datetime | not null |
@@ -97,7 +99,9 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key  |
 | business_ id | integer | not null, foreign key  |
+| parent_ id | integer | not null, foreign key  |
 | body | text | not null |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
+* has_many children
 
