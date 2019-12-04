@@ -1,6 +1,6 @@
-Welcome to the Jinx wiki!
+### Welcome to the Jinx wiki!
 
-Jinx, a Yelp clone for wizards, is a site which allows wizards to search for, rate, and review businesses.
+###Jinx, a Yelp clone for wizards, is a site which allows wizards to search for, rate, and review businesses.
 
 # Jinx Wiki
 * [MVP List](https://github.com/jmeyer90/Jinx/wiki/MVP-List)
