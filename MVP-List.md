@@ -13,22 +13,22 @@ Each business has an:
 * Owner
 * Location
 * Contact info
-* Hours of operation
-* Attributes
-* Cuisine
-* Price
+* Attribute List
 * Rating
-* Optional: link to website, menu, business image, reviews, ratings
+* Optional: link to website, menu (with many menu items), business image, user reviews & ratings
 
 User ratings, reviews, and uploaded images can be found on the business' page. User ratings and reviews cannot be altered by the business.
 
-### Search / Filters (12/13/19, 2 days)
+### Search / Filters / Attribute List (12/13/19, 2 days)
 Users can search for businesses by using the following filters:
-* Location / distance
+* Location: distance & neighborhood
 * Cuisine
+* Services
+* Rating
 * Price
+* Hours of operation: day, opening time, closing time
 * Highest rated / most reviewed
-* Selected attributes
+* Misc attributes: Good for groups, has happy hour, etc.
 
 ### Reviews / Ratings (12/17/19, 1 days)
 * Users can leave reviews for a business.
