@@ -111,6 +111,8 @@
                 id: 1,
                 business_id: 1,
                 price_rating: 3,
+                created_at: datetime,
+                updated_at: datetime,
                 hours_of_operation: {1,2,3,4,5,6,7}
                 cuisine: {1,4},
                 neighborhood: 8,
@@ -121,6 +123,8 @@
                 id: 2,
                 business_id: 2,
                 price_rating: 3,
+                created_at: datetime,
+                updated_at: datetime,
                 hours_of_operation: {1,8,9,4,5,10,11},
                 cuisine: {5},
                 neighborhood: 1,
@@ -131,6 +135,8 @@
                 id: 3,
                 business_id: 3,
                 price_rating: 2,
+                created_at: datetime,
+                updated_at: datetime,
                 hours_of_operation: {1,2,9,4,5,10,7}
                 cuisine: null,
                 neighborhood: 4,
