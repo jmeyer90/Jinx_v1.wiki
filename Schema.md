@@ -39,7 +39,7 @@
 * index on type
 * index on rating
 * has_one owner ( instance of user )
-* has_one attribute_list ( hash, instance of attribute )
+* has_many attributes
 * has_many reviews / ratings
 
 # Reviews / Ratings
