@@ -23,7 +23,7 @@ User ratings, reviews, and uploaded images can be found on the business' page. U
 Users can search for businesses by using the following filters:
 * Location: distance & neighborhood
 * Cuisine
-* Services
+* Services offered
 * Rating
 * Price
 * Hours of operation: day, opening time, closing time
