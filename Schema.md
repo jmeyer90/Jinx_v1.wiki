@@ -16,7 +16,6 @@
 * index on session_token, unique: true
 * has_many authored_reviews / authored_ratings
 
-
 # Businesses
 | column name | data type | details |
 |---|---|---|
@@ -25,14 +24,11 @@
 | address | string | not null, indexed, unique |
 | type | string | not null, indexed |
 | rating | integer | not null, indexed |
-| neighborhood | string | not null |
 | phone_number | string | not null, indexed |
-| cuisine | object / hash | contains strings |
-| services | object / hash | contains strings |
 | website | string | optional |
 | image_url | file_path | optional |
-|created_at | datetime | not null |
-|updated_at | datetime | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 * index on name, unique: true
 * index on address, unique: true
 * index on type
@@ -47,55 +43,85 @@
 |---|---|---|
 | id | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key |
-| business_ id | integer | not null, indexed, foreign key  |
+| business_ id | integer | not null, indexed, foreign key |
+| rating | integer | not null, indexed |
 | title | string | optional |
 | body | text | optional |
-| rating | integer | optional |
 | image_url | file_path | optional |
-|created_at | datetime | not null |
-|updated_at | datetime | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 * index on user_id
 * index on business_id
+* index on rating
 * has_many comments
 * function to make sure at least one of the four is present: title, body, rating, image
 
-# Search / Filters
-### No database storage
-* searches through all businesses by attribute keys and values.
-* filter by attribute keys, price
-* filter by functions: highest rated, most reviewed
-
-# Map
-### No database storage
-### Will import relevant library / node / gem-file.
-* Search for nearby businesses based off filters and user's locations
-* Clickable icons to display more info about a business
-
-# Attributes
+# Attribute Lists
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
-| cuisine | array | null false, indexed, array of strings |
-| hours of operation | array | null false, indexed, array of datetimes |
-| neighborhood | string | null false, indexed |
-| misc_attributes | array | indexed, array of strings |
-|created_at | datetime | not null |
-|updated_at | datetime | not null |
+| business_id | integer | foreign key |
+| price_rating | integer | null false, indexed |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* index on price_rating
+* has_many hours_of_operations
+* has_many cuisines
+* has_many misc_attributes
+* has_many services
+* has_one neighborhood
 
-# Menu
+# Neighborhood
+| column name | data type | details |
+|---|---|---|
+| id | integer | primary key |
+| name | string | null false, indexed |
+* index on name
+
+# Services
+| column name | data type | details |
+|---|---|---|
+| id | integer | primary key |
+| name | string | null false, indexed |
+* index on name
+
+# Hours of Operation
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
-| business_id | string | null false, foreign key |
-| menu_items | object / hash | null false, contains foreign keys |
-| description | text | optional |
-|created_at | datetime | not null |
-|updated_at | datetime | not null |
+| day | string | not null, indexed |
+| opens | datetime | not null, indexed |
+| closes | datetime | not null, indexed |
+* index on day
+* index on opens
+* index on closes
+
+# Cuisine
+| column name | data type | details |
+|---|---|---|
+| id | integer | primary key |
+| name | string | null false, indexed |
+* index on name
+
+# Misc Attributes
+| column name | data type | details |
+|---|---|---|
+| id | integer | primary key |
+| name | string | null false, indexed |
+* index on name
+
+# Menus
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, primary key |
+| business_id | integer | foreign key |
+* has_many menu_items
 
 # MenuItem
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
+| menu_id | integer | foreign key |
 | title | string | null false |
 | price | integer | null false |
 | description | text | optional |
@@ -115,3 +141,14 @@
 |updated_at | datetime | not null |
 * has_many children
 
+# Search / Filters
+### No database storage
+* searches through all businesses by attribute keys and values.
+* filter by attribute keys, price
+* filter by functions: highest rated, most reviewed
+
+# Map
+### No database storage
+### Will import relevant library / node / gem-file.
+* Search for nearby businesses based off filters and user's locations
+* Clickable icons to display more info about a business
