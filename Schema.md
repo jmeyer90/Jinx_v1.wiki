@@ -107,7 +107,8 @@
 |---|---|---|
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key  |
-| business_ id | integer | not null, foreign key  |
+| business_id | integer | not null, foreign key  |
+| rating_review_id | integer | not null, foreign key  |
 | parent_ id | integer | optional, foreign key  |
 | body | text | not null |
 |created_at | datetime | not null |
