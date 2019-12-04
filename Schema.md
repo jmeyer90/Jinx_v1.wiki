@@ -76,6 +76,8 @@
 |---|---|---|
 | id | integer | primary key |
 | name | string | null false, indexed |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 * index on name
 
 # Services
@@ -83,6 +85,8 @@
 |---|---|---|
 | id | integer | primary key |
 | name | string | null false, indexed |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 * index on name
 
 # Hours of Operation
@@ -92,6 +96,8 @@
 | day | string | not null, indexed |
 | opens | datetime | not null, indexed |
 | closes | datetime | not null, indexed |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 * index on day
 * index on opens
 * index on closes
@@ -101,6 +107,8 @@
 |---|---|---|
 | id | integer | primary key |
 | name | string | null false, indexed |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 * index on name
 
 # Misc Attributes
@@ -108,6 +116,8 @@
 |---|---|---|
 | id | integer | primary key |
 | name | string | null false, indexed |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 * index on name
 
 # Menus
@@ -115,6 +125,8 @@
 |---|---|---|
 | id | integer | not null, primary key |
 | business_id | integer | foreign key |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 * has_many menu_items
 
 # MenuItem
