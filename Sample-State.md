@@ -275,6 +275,8 @@
                 rating_review_id: 2,
                 parent_id: null,
                 body: "....",
+                created_at: datetime,
+                updated_at: datetime,
                 children: {7,13}
                 }
             2: {
@@ -284,6 +286,8 @@
                 rating_review_id: 1,
                 parent_id: null,
                 body: "....",
+                created_at: datetime,
+                updated_at: datetime,
                 children: {5}
                 }
             3: {
@@ -293,6 +297,8 @@
                 rating_review_id: 2,
                 parent_id: 1,
                 body: "....",
+                created_at: datetime,
+                updated_at: datetime,
                 children: {}
                 }
        }
