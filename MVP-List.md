@@ -28,7 +28,7 @@ Users can search for businesses by using the following filters:
 * Price
 * Hours of operation: day, opening time, closing time
 * Highest rated / most reviewed
-* Misc attributes: Good for groups, has happy hour, etc.
+* Misc attributes: Good for groups, has happy hour, takes reservations, etc.
 
 ### Reviews / Ratings (12/17/19, 1 days)
 * Users can leave reviews for a business.
