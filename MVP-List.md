@@ -36,6 +36,7 @@ Users can search for businesses by using the following filters:
 * Users can leave a review and rating for a business in a single post.
 * A business' rating is the median of all user ratings.
 * Users can upload an image on separate from or along with their review / rating.
+* Users can comment on reviews. Comments will have timestamps.
 
 ### Map (12/18/19, 2 days)
 * On the search result page, a map will show the filtered businesses for a given area.
