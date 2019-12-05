@@ -4,7 +4,8 @@
 
 * _GET /_ 
 
-    controllers/StaticPagesController#root -> views/root.html
+    - controllers/StaticPagesController#root -> views/root.html
+    - Renders home page with navigation bar
 
 ## **_API Endpoints_**
 
@@ -12,7 +13,17 @@
 
 * _POST api/users_ 
 
-    Sign-up
+    - Sign-up for an account
+
+### session 
+
+* _POST api/session_ 
+
+    - Log-in to your account
+
+* _DELETE api/session_ 
+
+    - Log-out of your account
 
 ### businesses
 
