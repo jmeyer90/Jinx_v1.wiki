@@ -21,6 +21,7 @@ The following routes will rendered in our App between the NavBar and Footer.
 
 * /search?query_string
     - BusinessIndex
+
         * BusinessIndexItem 
 
 * /businesses/id
