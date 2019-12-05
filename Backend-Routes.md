@@ -10,28 +10,40 @@
 
 ### users 
 
-* test
+* _GET /_
 
 ### businesses
 
-* test
+* _GET /_ 
+
+    controllers/StaticPagesController#root -> views/root.html
 
 ### ratings/reviews
 
-* test
+* _GET /_ 
+
+    controllers/StaticPagesController#root -> views/root.html
 
 ### comments
 
-* test
+* _GET /_ 
+
+    controllers/StaticPagesController#root -> views/root.html
 
 ### menu
 
-* test
+* _GET /_ 
+
+    controllers/StaticPagesController#root -> views/root.html
 
 ### attribute lists
 
-* test
+* _GET /_ 
+
+    controllers/StaticPagesController#root -> views/root.html
 
 ### menus
 
-* test
+* _GET /_ 
+
+    controllers/StaticPagesController#root -> views/root.html
