@@ -43,8 +43,16 @@
     - Removes a review.
 
 ### comments
-* _GET /_ 
-    controllers/StaticPagesController#root -> views/root.html
+* _GET api/businesses/id/reviews/id/comments_ 
+    - Returns all comments for a review.
+* _GET api/businesses/id/reviews/id/comments/id_
+    - Returns a comment for a review.
+* _POST api/businesses/id/reviews/id/comments/id_ 
+    - Creates a comment for a review.
+* _PATCH api/businesses/id/reviews/comments/id_ 
+    - Edits a comment for a review.
+* _DELETE api/comments/id_ 
+    - Removes a comment.
 
 ### menu
 * _GET api/businesses/id/menus_ 
@@ -59,7 +67,16 @@
     - Removes a menu.
 
 ### attribute lists
-* _GET /
+* _GET api/businesses/id/attributes_ 
+    - Returns an attribute list containing all attributes for a business (lunch, dinner, etc).
+* _GET api/businesses/id/attributes/id_
+    - Returns an attribute list for a business.
+* _POST api/businesses/id/attributes_ 
+    - Creates an attribute list for a business.
+* _PATCH api/businesses/id/attributes/id_ 
+    - Edits an attribute list.
+* _DELETE api/attributes/id_ 
+    - Removes an attribute list and all attributes.
 
 ### menus
 * _GET /_ 
