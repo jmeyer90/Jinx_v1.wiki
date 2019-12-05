@@ -10,7 +10,9 @@
 
 ### users 
 
-* _GET /_
+* _POST api/users_ 
+
+    Sign-up
 
 ### businesses
 
