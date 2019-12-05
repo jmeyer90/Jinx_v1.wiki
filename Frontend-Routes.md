@@ -24,7 +24,6 @@ The following routes will rendered in our App between the NavBar and Footer.
    - Splash/Home Page
 * /
    - Splash/Home Page
-v
 * /
    - Splash/Home Page
 * /
