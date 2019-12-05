@@ -11,16 +11,16 @@ The components will be organized as such:
 
 The following routes will rendered in our App between the NavBar and Footer.
 * /
-    - Splash/Home Page
+    - Splash/HomePage
 
 * /login
-    - Session Form
+    - SessionForm
 
 * /signup
-    - Session Form
+    - SessionForm
 
 * /search?query_string
-    - Business Index
+    - BusinessIndex
         * BusinessIndexItem 
 
 * /businesses/id
@@ -28,10 +28,10 @@ The following routes will rendered in our App between the NavBar and Footer.
         * MenuIndexItem
         * AttributeListIndexItem
             - AttributesIndex
+
         * ReviewsIndex
             - ReviewsIndexItem
-                * CommentsIndex
-                    - CommentsIndexItem (Nested children comments)
 
-* /
-   - Splash/Home Page
+                * CommentsIndex
+
+                    - CommentsIndexItem (Nested children comments)
