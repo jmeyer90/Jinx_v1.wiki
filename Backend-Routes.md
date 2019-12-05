@@ -4,7 +4,7 @@
 
 * _GET /_ 
     - controllers/StaticPagesController#root -> views/root.html
-    - Renders home page with navigation bar
+    - Renders home page with a navigation bar which includes all attributes
 
 ## **_API Endpoints_**
 
@@ -26,25 +26,40 @@
 * _POST api/businesses_ 
     - Creates a business.
 * _PATCH api/businesses/id_ 
-    - Edit a business.
+    - Edits a business.
 * _DELETE api/businesses/id_ 
-    - Remoes a bussiness
+    - Removes a business.
 .
 ### ratings/reviews
-* _GET /_ 
-    controllers/StaticPagesController#root -> views/root.html
+* _GET api/businesses/id/reviews_ 
+    - Returns all reviews for a business.
+* _GET api/businesses/id/reviews/id_
+    - Returns a review for a business.
+* _POST api/businesses/id/reviews_ 
+    - Creates a review for a business.
+* _PATCH api/businesses/id/reviews/id_ 
+    - Edits a review.
+* _DELETE api/reviews/id_ 
+    - Removes a review.
 
 ### comments
 * _GET /_ 
     controllers/StaticPagesController#root -> views/root.html
 
 ### menu
-* _GET /_ 
-    controllers/StaticPagesController#root -> views/root.html
+* _GET api/businesses/id/menus_ 
+    - Returns all menus for a business (lunch, dinner, etc).
+* _GET api/businesses/id/menus/id_
+    - Returns a menu for a business.
+* _POST api/businesses/id/menu_ 
+    - Creates a menu for a business.
+* _PATCH api/businesses/id/reviews/id_ 
+    - Edits a menu.
+* _DELETE api/reviews/id_ 
+    - Removes a menu.
 
 ### attribute lists
-* _GET /_ 
-    controllers/StaticPagesController#root -> views/root.html
+* _GET /
 
 ### menus
 * _GET /_ 
