@@ -78,6 +78,3 @@
 * _DELETE api/attributes/id_ 
     - Removes an attribute list and all attributes.
 
-### menus
-* _GET /_ 
-    controllers/StaticPagesController#root -> views/root.html
