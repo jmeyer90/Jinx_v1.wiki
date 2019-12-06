@@ -321,9 +321,9 @@
 
     }
 + session: { 
-    - sessionToken: "some_crazy_string" 
     - currentUserId: 14 
     - location: instance of location
+    - currentTime: datetime
 
     }
 
