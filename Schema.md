@@ -2,13 +2,12 @@
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
-| username | string | not null, indexed, unique |
 | email | string | not null, indexed, unique |
 | session_token | string | not null, indexed, unique |
 | password_digest | string | not null |
 | f_name | string | not null |
 | l_name | string | not null |
-| location | object / hash | optional |
+| zipCode | intger | optional |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 * index on username, unique: true
@@ -22,11 +21,11 @@
 | id | integer | not null, primary key |
 | name | string | not null, indexed, unique |
 | address | string | not null, indexed, unique |
+| long | float | not null, indexed |
+| lat | float | not null, indexed |
 | type | string | not null, indexed |
-| rating | integer | not null, indexed |
-| phone_number | string | not null, indexed |
 | website | string | optional |
-| image_url | file_path | optional |
+| phone_number | string | optional |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * index on name, unique: true
@@ -34,7 +33,8 @@
 * index on type
 * index on rating
 * has_one owner ( instance of user )
-* has one menu
+* has_one business_type
+* has_one menu
 * has_one attribute_list
 * has_many reviews / ratings
 
@@ -45,9 +45,7 @@
 | user_id | integer | not null, indexed, foreign key |
 | business_ id | integer | not null, indexed, foreign key |
 | rating | integer | not null, indexed |
-| title | string | optional |
 | body | text | optional |
-| image_url | file_path | optional |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * index on user_id
@@ -101,6 +99,15 @@
 * index on day
 * index on opens
 * index on closes
+
+# Business Type
+| column name | data type | details |
+|---|---|---|
+| id | integer | primary key |
+| type | string | null false, indexed |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
+* index on name
 
 # Cuisine
 | column name | data type | details |
