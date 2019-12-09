@@ -5,26 +5,26 @@
             1: {
                 id: 1,
                 email: "SwirlinMerlin@magic.com",
-                authored_reviews: {1,2}, 
-                authored_comments: {1,4}
+                authoredReviews: {1,2}, 
+                authoredComments: {1,4}
             },
             2: {
                 id: 2,
                 email: "BoyWhoLived@hogwarts.edu",
-                authored_reviews: {3}, 
-                authored_comments: {2}
+                authoredReviews: {3}, 
+                authoredComments: {2}
             },
             3: {
                 id: 3,
                 email: "G-Dalf@newZealandTourism.gov",
-                authored_reviews: {},
-                authored_comments: {3,7}
+                authoredReviews: {},
+                authoredComments: {3,7}
             },
             3: {
                 id: 4,
                 email: "TheDarkLord@foxnews.com",
-                authored_reviews: {4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20} ,
-                authored_comments: {5,6,8,9}
+                authoredReviews: {4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20} ,
+                authoredComments: {5,6,8,9}
             },
         },
     - businesses: {
@@ -36,11 +36,11 @@
                 type: 1,
                 lat: 445.028428,
                 long: 983.9850249,
-                phone number: "718-123-4567",
+                phoneNumber: "718-123-4567",
                 website: "www.fifafoods.com",
-                attribute_list: 1,
+                attributeList: 1,
                 menu: 1,
-                reviews_ratings: {5,7,11,14},
+                reviewsRatings: {5,7,11,14},
                 owner: 17
             },
             2: {
@@ -50,12 +50,11 @@
                 type: 1,
                 lat: 545.028428,
                 long: 783.9850249,
-                phone number: "718-098-7654",
+                phoneNumber: "718-098-7654",
                 website: "www.rararacclettes.com",
-                img_url: "file/path/2",
-                attribute_list: 2,
+                attributeList: 2,
                 menu: 2,
-                reviews_ratings: {4,7,8,13},
+                reviewsRatings: {4,7,8,13},
                 owner: 32
             },
             3: {
@@ -65,12 +64,11 @@
                 type: 3,
                 lat: 489.028428,
                 long: 793.9850249,
-                phone number: "718-765-4321",
+                phoneNumber: "718-765-4321",
                 website: "www.wickedwands.com",
-                img_url: "file/path/3",
-                attribute_list: 3,
+                attributeList: 3,
                 menu: null,
-                reviews_ratings: {21,34,36,43},
+                reviewsRatings: {21,34,36,43},
                 owner: 9
              }
         },
@@ -78,72 +76,67 @@
 
             1: {
                 id: 1,
-                user_id: 1,
-                business_id: 3,
+                userId: 1,
+                businessId: 3,
                 rating: 5,
-                title: "What a wand!",
                 body: "....",
-                img_url: null,
                 comments: {2,3}
                 }
             2: {
                 id: 2,
-                user_id: 2,
-                business_id: 2,
+                userId: 2,
+                businessId: 2,
                 rating: 4,
-                title: "Mighty Melty",
                 body: "....",
-                img_url: "file/path/5",
                 comments: {1}
                 }
             3: {
                 id: 3,
-                user_id: 4,
-                business_id: 1,
+                userId: 4,
+                businessId: 1,
                 rating: 0.5,
                 title: null,
                 body: null,
-                img_url: null,
                 comments: {}
                 }
         },
-    - attribute_lists: {
+    - attributeLists: {
 
             1: {
                 id: 1,
-                business_id: 1,
-                price_rating: 3,
-                created_at: datetime,
-                updated_at: datetime,
-                hours_of_operation: {1,2,3,4,5,6,7}
+                businessId: 1,
+                priceRating: 3,
+                createdAt: datetime,
+                updatedAt: datetime,
+                hoursOfOperation: {1,2,3,4,5,6,7}
                 cuisine: {1,4},
                 neighborhood: 8,
                 services: null,
-                misc_attributes: {1,4,7}
+                miscAttributes: {1,4,7}
                 }
             2: {
                 id: 2,
-                business_id: 2,
-                price_rating: 3,
-                created_at: datetime,
-                updated_at: datetime,
-                hours_of_operation: {1,8,9,4,5,10,11},
+                businessId: 2,
+                priceRating: 3,
+                createdAt: datetime,
+                updatedAt: datetime,
+                hoursOfOperation: {1,8,9,4,5,10,11},
                 cuisine: {5},
                 neighborhood: 1,
                 services: null,
-                misc_attributes: {1,4,7}
+                miscAttributes: {1,4,7}
                 }
             3: {
                 id: 3,
-                business_id: 3,
-                price_rating: 2,
-                created_at: datetime,
-                updated_at: datetime,
-                hours_of_operation: {1,2,9,4,5,10,7}
+                businessId: 3,
+                priceRating: 2,
+                createdAt: datetime,
+                updatedAt: datetime,
+                hoursOfOperation: {1,2,9,4,5,10,7}
                 cuisine: null,
                 neighborhood: 4,
                 services: {4,7},
-                misc_attributes: {1,4,7}
+                miscAttributes: {1,4,7}
                 }
         },
 
@@ -178,7 +171,7 @@
                 name: "Hell's Kitchen",
                 }
        },
-    - hours_of_operation: {
+    - hoursOfOperation: {
 
             1: {
                 id: 1,
@@ -213,7 +206,7 @@
                 name: "French",
                 }
        },
-    - misc_attributes: {
+    - miscAttributes: {
 
             1: {
                 id: 1,
@@ -232,50 +225,47 @@
 
             1: {
                 id: 1,
-                business_id: 1,
-                menu_items: {1,2,3,4,5,6,7,8,9,10,11,12},
+                businessId: 1,
+                menuItems: {1,2,3,4,5,6,7,8,9,10,11,12},
                 }
             2: {
                 id: 2,
-                business_id: 2,
-                menu_items: {13,14,15,16,17,18,19,20},
+                businessId: 2,
+                menuItems: {13,14,15,16,17,18,19,20},
                 }
         },
     - menuItems: {
 
             1: {
                 id: 1,
-                menu_id: 1,
+                menuId: 1,
                 title: 1,
                 price: 10,
-                description: 1,
-                img_url: "file/path/6"
+                description: 1
                 }
             2: {
                 id: 2,
-                menu_id: 1,
+                menuId: 1,
                 title: 1,
                 price: 12.50,
-                description: 1,
-                img_url: "file/path/7"
+                description: 1
                 }
             3: {
                 id: 3,
-                menu_id: 1,
+                menuId: 1,
                 title: 1,
                 price: 16,
-                description: 1,
-                img_url: "file/path/8"
+                description: 1
                 }
         },
     - comments: {
 
             1: {
                 id: 1,
-                user_id: 1,
+                userId: 1,
                 business_id: 3,
-                rating_review_id: 2,
-                parent_id: null,
+                ratingReviewId: 2,
+                parentId: null,
                 body: "....",
                 created_at: datetime,
                 updated_at: datetime,
@@ -283,10 +273,10 @@
                 }
             2: {
                 id: 2,
-                user_id: 2,
-                business_id: 1,
-                rating_review_id: 1,
-                parent_id: null,
+                userId: 2,
+                businessId: 1,
+                ratingReviewId: 1,
+                parentId: null,
                 body: "....",
                 created_at: datetime,
                 updated_at: datetime,
@@ -294,10 +284,10 @@
                 }
             3: {
                 id: 3,
-                user_id: 3,
-                business_id: 3,
-                rating_review_id: 2,
-                parent_id: 1,
+                userId: 3,
+                businessId: 3,
+                ratingReviewId: 2,
+                parentId: 1,
                 body: "....",
                 created_at: datetime,
                 updated_at: datetime,
