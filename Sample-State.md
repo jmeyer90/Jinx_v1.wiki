@@ -4,25 +4,25 @@
 
             1: {
                 id: 1,
-                username: "Swirlin' Merlin",
+                email: "SwirlinMerlin@magic.com",
                 authored_reviews: {1,2}, 
                 authored_comments: {1,4}
             },
             2: {
                 id: 2,
-                username: "Boy Who Lived",
+                email: "BoyWhoLived@hogwarts.edu",
                 authored_reviews: {3}, 
                 authored_comments: {2}
             },
             3: {
                 id: 3,
-                username: "G-Dalf",
+                email: "G-Dalf@newZealandTourism.gov",
                 authored_reviews: {},
                 authored_comments: {3,7}
             },
             3: {
                 id: 4,
-                username: "The Dark Lord",
+                email: "TheDarkLord@foxnews.com",
                 authored_reviews: {4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20} ,
                 authored_comments: {5,6,8,9}
             },
@@ -33,11 +33,11 @@
                 id: 1,
                 name: "Filona's Fanciful Foods",
                 address: "123 Fake St",
-                type: "restuarant",
-                rating: 4,
+                type: 1,
+                lat: 445.028428,
+                long: 983.9850249,
                 phone number: "718-123-4567",
                 website: "www.fifafoods.com",
-                img_url: "file/path/1",
                 attribute_list: 1,
                 menu: 1,
                 reviews_ratings: {5,7,11,14},
@@ -47,8 +47,9 @@
                 id: 2,
                 name: "Randery's Rambunctious Raclettery",
                 address: "46 Example Rd",
-                type: "restuarant",
-                rating: 4.5,
+                type: 1,
+                lat: 545.028428,
+                long: 783.9850249,
                 phone number: "718-098-7654",
                 website: "www.rararacclettes.com",
                 img_url: "file/path/2",
@@ -61,8 +62,9 @@
                 id: 3,
                 name: "Windburg's Wonderful Wands",
                 address: "4671 Somewhere Ave",
-                type: "wand shop",
-                rating: 5,
+                type: 3,
+                lat: 489.028428,
+                long: 793.9850249,
                 phone number: "718-765-4321",
                 website: "www.wickedwands.com",
                 img_url: "file/path/3",
@@ -322,9 +324,6 @@
     }
 + session: { 
     - currentUserId: 14 
-    - location: instance of location
-    - currentTime: datetime
-
     }
 
 }
