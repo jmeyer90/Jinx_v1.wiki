@@ -11,6 +11,8 @@
 ### users 
 * _GET api/users_
     - Returns all users.
+* _GET api/users/:userId_
+    - Returns a user based on wildcard id.
 * _POST api/users_ 
     - Sign-up for an account
 
