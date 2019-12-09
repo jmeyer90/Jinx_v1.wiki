@@ -21,14 +21,16 @@ The following routes will rendered in our App between the NavBar and Footer.
 
 * /search?query_string
     - BusinessIndex
+        * BusinessIndexItem
 
-        * BusinessIndexItem 
+    - MapComponent
+        * Interactive Component
 
 * /businesses/id
     - BusinessIndexItem
-        * MenuIndexItem
-        * AttributeListIndexItem
-            - AttributesIndex
+
+        - MapComponent
+            * Interactive Component
 
         * ReviewsIndex
             - ReviewsIndexItem
@@ -36,3 +38,7 @@ The following routes will rendered in our App between the NavBar and Footer.
                 * CommentsIndex
 
                     - CommentsIndexItem (Nested children comments)
+
+        * MenuIndexItem ( Bonus )
+        * AttributeListIndexItem ( Bonus )
+            - AttributesIndex
