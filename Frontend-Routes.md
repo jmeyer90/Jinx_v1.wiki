@@ -9,7 +9,7 @@ The components will be organized as such:
                 * Main
                 * Footer
 
-The following routes will rendered in our App between the NavBar and Footer.
+The following routes will render in our App between the NavBar and Footer.
 * /
     - Splash/HomePage
 
@@ -27,7 +27,7 @@ The following routes will rendered in our App between the NavBar and Footer.
         * Interactive Component
 
 * /businesses/id
-    - BusinessIndexItem
+    - BusinessShowItem
 
         - MapComponent
             * Interactive Component
