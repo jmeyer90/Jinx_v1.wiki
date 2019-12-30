@@ -63,28 +63,17 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * index on price_rating
-* has_many hours_of_operations
-* has_many cuisines
-* has_many misc_attributes
-* has_many services
-* has_one neighborhood
+* has_many attribute_items
 
-# Neighborhood
+# AttributeItem
 | column name | data type | details |
 |---|---|---|
 | id | integer | primary key |
+| category | string | null false, indexed |
 | name | string | null false, indexed |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
-* index on name
-
-# Services
-| column name | data type | details |
-|---|---|---|
-| id | integer | primary key |
-| name | string | null false, indexed |
-|created_at | datetime | not null |
-|updated_at | datetime | not null |
+* index on category
 * index on name
 
 # Hours of Operation
@@ -99,33 +88,6 @@
 * index on day
 * index on opens
 * index on closes
-
-# Business Type
-| column name | data type | details |
-|---|---|---|
-| id | integer | primary key |
-| type | string | null false, indexed |
-|created_at | datetime | not null |
-|updated_at | datetime | not null |
-* index on name
-
-# Cuisine
-| column name | data type | details |
-|---|---|---|
-| id | integer | primary key |
-| name | string | null false, indexed |
-|created_at | datetime | not null |
-|updated_at | datetime | not null |
-* index on name
-
-# Misc Attributes
-| column name | data type | details |
-|---|---|---|
-| id | integer | primary key |
-| name | string | null false, indexed |
-|created_at | datetime | not null |
-|updated_at | datetime | not null |
-* index on name
 
 # Menus
 | column name | data type | details |
@@ -146,19 +108,6 @@
 | description | text | optional |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
-
-# Comments
-| column name | data type | details |
-|---|---|---|
-| id | integer | not null, primary key |
-| user_id | integer | not null, foreign key  |
-| business_id | integer | not null, foreign key  |
-| rating_review_id | integer | not null, foreign key  |
-| parent_ id | integer | optional, foreign key  |
-| body | text | not null |
-|created_at | datetime | not null |
-|updated_at | datetime | not null |
-* has_many children
 
 # Search / Filters
 ### No database storage
